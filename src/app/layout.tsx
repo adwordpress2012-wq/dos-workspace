@@ -17,6 +17,13 @@ export const metadata: Metadata = {
   description:
     "Run your business from one AI-powered workspace with DOS Calendar, SCW, Micah, QuoteOS, workflows, reminders, bookings, and customer operations.",
   metadataBase: new URL("https://dosworkspace.com"),
+  icons: {
+    icon: [{ url: "/favicon.png", sizes: "512x512", type: "image/png" }],
+    shortcut: [{ url: "/favicon.png", type: "image/png" }],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
+  },
   openGraph: {
     title: "DOS Workspace",
     description:

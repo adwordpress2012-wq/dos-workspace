@@ -14,7 +14,7 @@ export function Footer() {
     <footer className="border-t border-white/[0.08]">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-6 py-10 lg:flex-row lg:items-center lg:justify-between lg:px-8">
         <div>
-          <Brand />
+          <Brand size="footer" />
           <p className="mt-5 text-sm text-slate-400">
             © 2026 DOS - Directive Operating Systems Pty Ltd. All rights reserved.
           </p>

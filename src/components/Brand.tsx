@@ -1,13 +1,27 @@
-export function Brand() {
+import Image from "next/image";
+
+type BrandProps = {
+  size?: "nav" | "footer";
+};
+
+const sizeClasses = {
+  nav: "h-11 w-auto sm:h-12 lg:h-14",
+  footer: "h-10 w-auto sm:h-11",
+};
+
+export function Brand({ size = "nav" }: BrandProps) {
   return (
-    <a href="#top" className="flex items-center gap-3" aria-label="DOS Workspace home">
-      <span className="grid size-10 place-items-center rounded-lg border border-cyan-300/30 bg-cyan-300/10 text-sm font-bold text-cyan-100 shadow-[0_0_28px_rgba(34,211,238,0.22)]">
-        DOS
-      </span>
-      <span className="text-lg tracking-tight text-white">
-        <span className="font-bold">DOS</span>{" "}
-        <span className="font-light text-slate-200">Workspace</span>
-      </span>
+    <a href="#top" className="inline-flex items-center" aria-label="DOS Workspace home">
+      <Image
+        src="/dos-workspace-logo.png"
+        alt="DOS Workspace"
+        width={1774}
+        height={887}
+        priority={size === "nav"}
+        quality={100}
+        sizes={size === "nav" ? "(min-width: 1024px) 224px, (min-width: 640px) 192px, 176px" : "(min-width: 640px) 160px, 140px"}
+        className={sizeClasses[size]}
+      />
     </a>
   );
 }

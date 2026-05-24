@@ -3,7 +3,7 @@ import { LockKeyhole, Settings2 } from "lucide-react";
 export function AdminConsole() {
   return (
     <section id="admin-console" className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
-      <div className="relative overflow-hidden rounded-[2rem] border border-white/[0.10] bg-white/[0.04] p-8 shadow-2xl shadow-cyan-950/20 sm:p-10 lg:p-14">
+      <div className="relative overflow-hidden rounded-[2rem] border border-white/[0.10] bg-white/[0.04] p-8 shadow-2xl shadow-violet-950/20 backdrop-blur-xl sm:p-10 lg:p-14">
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_82%_20%,rgba(34,211,238,0.16),transparent_30%),radial-gradient(circle_at_18%_88%,rgba(168,85,247,0.16),transparent_30%)]" />
         <div className="grid gap-10 lg:grid-cols-[1fr_0.72fr] lg:items-center">
           <div>
@@ -28,11 +28,11 @@ export function AdminConsole() {
               </span>
             </div>
           </div>
-          <div className="rounded-2xl border border-white/[0.10] bg-slate-950/75 p-5">
+          <div className="rounded-2xl border border-white/[0.10] bg-slate-950/75 p-5 backdrop-blur-sm">
             {["Workspace settings", "Enabled modules", "Operational systems", "Team access"].map((item) => (
               <div key={item} className="flex items-center justify-between border-b border-white/[0.08] py-4 last:border-b-0">
                 <span className="text-sm font-medium text-slate-200">{item}</span>
-                <span className="h-2 w-16 rounded-full bg-gradient-to-r from-cyan-300 to-purple-300" />
+                <span className="h-2 w-16 rounded-full bg-gradient-to-r from-violet-400 to-cyan-300" />
               </div>
             ))}
           </div>

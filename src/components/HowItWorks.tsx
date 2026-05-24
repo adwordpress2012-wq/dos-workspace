@@ -11,11 +11,12 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="border-y border-white/[0.08] bg-white/[0.025]">
+    <section id="how-it-works" className="relative border-y border-white/[0.08] bg-white/[0.025] backdrop-blur-sm">
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_0%,rgba(124,58,237,0.10),transparent_45%)]" />
       <div className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-3xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.24em] text-purple-200">How it works</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.24em] text-violet-200">How it works</p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight text-white sm:text-5xl">
               One connected operational loop.
             </h2>
@@ -30,7 +31,7 @@ export function HowItWorks() {
             const Icon = step.icon;
             return (
               <div key={step.label} className="relative">
-                <div className="h-full rounded-2xl border border-white/[0.10] bg-slate-950/70 p-5">
+                <div className="h-full rounded-2xl border border-white/[0.10] bg-slate-950/70 p-5 backdrop-blur-sm">
                   <div className="flex items-center justify-between">
                     <span className="font-mono text-xs text-slate-500">0{index + 1}</span>
                     <Icon className="text-cyan-200" size={20} aria-hidden="true" />

@@ -1,8 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #050712;
+  --background: #030712;
   --foreground: #f5f7fb;
+  --dos-purple: #8b5cf6;
+  --dos-violet: #7c3aed;
+  --dos-cyan: #22d3ee;
+  --dos-teal: #06b6d4;
+  --glass-bg: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
 }
 
 @theme inline {
@@ -28,10 +34,31 @@ html {
 }
 
 ::selection {
-  background: rgba(20, 184, 166, 0.35);
+  background: rgba(139, 92, 246, 0.35);
   color: #ffffff;
 }
 
 a {
   text-underline-offset: 4px;
+}
+
+.dos-gradient-text {
+  background: linear-gradient(135deg, #c4b5fd 0%, #a78bfa 35%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.dos-glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+}
+
+.dos-glow-purple {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.18) 0%, transparent 70%);
+}
+
+.dos-glow-cyan {
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.14) 0%, transparent 70%);
 }
